@@ -1,78 +1,50 @@
-# Homero Gazze
+[![Homero Gazze — Software Engineer · Mobile & Full Stack. Explore my portfolio.](assets/homero-gazze.jpg)](https://homero-gazze.vercel.app/)
 
-**Mobile Engineer · Android Developer · Product-Oriented Software Developer**
+**[Explore my desk](https://homero-gazze.vercel.app/)** · [CV in English](https://homero-gazze.vercel.app/cv/Homero-Gazze-en.pdf) · [CV en español](https://homero-gazze.vercel.app/cv/Homero-Gazze-es.pdf) · [LinkedIn](https://www.linkedin.com/in/homero-gazze/) · [Email](mailto:hgazze0@gmail.com)
 
-Argentina 🇦🇷 · Disponible para trabajo remoto  
-[Email](mailto:hgazze0@gmail.com) · [LinkedIn](https://www.linkedin.com/in/homero-gazze-428723319/) 
+## From racing games to recording video
 
-Desarrollador especializado en aplicaciones mobile, principalmente Android con Kotlin y Jetpack Compose.
+I started coding in Unity and C#, figuring out how to make a little red car dodge obstacles. Today I’m a **Software Engineer specializing in mobile and full-stack development**. I co-founded [Bloomaut](https://homero-gazze.vercel.app/proyectos/bloomaut/), where I build the Android and iOS apps and the web frontend.
 
-Tengo más de 4 años programando y más de 2 años trabajando como freelancer en proyectos mobile y web. Construí aplicaciones desde cero, publiqué productos en App Store y Google Play y coordiné equipos de desarrollo de hasta 6 personas.
+One problem I’ve worked on at Bloomaut is how to help someone practice on camera. They can prepare a script, record a scene and review the take without leaving the app. The platform also uses Whisper for transcription and LangChain to connect OpenAI models to content workflows.
 
-Actualmente soy cofundador de Bloomaut, donde participo en el diseño de producto, arquitectura, frontend web y desarrollo completo de las aplicaciones mobile.
+I’ve led a mobile team at **nenes.io**, built web products for international clients and shipped apps to Google Play and the App Store. I’m based in Corrientes, Argentina, and **open to remote full-time and contract roles**.
 
----
+<details>
+<summary><strong>Leer en español</strong></summary>
 
-## Tecnologías
+### De los videojuegos a la grabación de video
 
-| Área | Tecnologías |
-|---|---|
-| Android | Kotlin · Jetpack Compose · Android SDK · Clean Architecture |
-| iOS | Swift · SwiftUI · iOS SDK |
+Empecé a programar con Unity y C#, buscando la forma de que un autito rojo esquivara obstáculos. Hoy desarrollo aplicaciones móviles y web. Cofundé [Bloomaut](https://homero-gazze.vercel.app/proyectos/bloomaut/), donde trabajo en las apps de Android e iOS y en el frontend web.
+
+En Bloomaut trabajé en la experiencia de practicar frente a la cámara. Quien graba puede preparar un guion, grabar una escena y revisar la toma sin salir de la app. La plataforma también usa Whisper para transcribir audio y LangChain para integrar modelos de OpenAI en la creación de contenido.
+
+Lideré el equipo móvil de **nenes.io**, desarrollé productos web para clientes internacionales y publiqué apps en Google Play y App Store. Vivo en Corrientes, Argentina, y **busco oportunidades remotas a tiempo completo o por contrato**.
+
+Cursé dos años y medio de la Licenciatura en Inteligencia Artificial en la Universidad de Palermo, sin completar la carrera. Me formé en desarrollo web full stack en Henry.
+
+</details>
+
+## On my desk
+
+Each object in [my portfolio](https://homero-gazze.vercel.app/) opens a project. Here are three places to start.
+
+| Project | What I worked on | Explore |
+| :--- | :--- | :--- |
+| 🎥 **Bloomaut** | Native camera and video playback, course navigation and product architecture | [Android](https://play.google.com/store/apps/details?id=com.bloomaut.bloomaut) · [iOS](https://apps.apple.com/ar/app/bloomaut/id6769131877) |
+| 🗺️ **Corrientes Viva** | An interactive 3D map of my city, with 138 neighborhoods and 74 place profiles | [Explore the map](https://corrientes-viva.vercel.app/) |
+| 🧾 **Bill Travel** | Expense entry, receipt uploads and transaction details in React Native | [Read the case study](https://homero-gazze.vercel.app/proyectos/bill-travel/) |
+
+## My toolkit
+
+| Area | Technologies |
+| :--- | :--- |
+| Mobile | Kotlin · Jetpack Compose · Android SDK · Swift · SwiftUI · React Native · Flutter · FFmpeg |
 | Frontend | React · Next.js · TypeScript · JavaScript · Tailwind CSS |
-| Backend | Node.js · NestJS · Express · REST APIs |
-| Bases de datos | MongoDB · PostgreSQL |
-| IA | OpenAI API · Integración de funcionalidades con IA |
-| Testing | Unit Testing · Jest |
-| Infraestructura | Git · GitHub · Vercel · CI/CD |
-| Publicación | Google Play · App Store · TestFlight |
+| Backend & data | Node.js · REST APIs · MongoDB · PostgreSQL |
+| AI development | Python · NumPy · OpenAI API · LangChain · Whisper · TensorFlow Lite · Alan AI |
+| Delivery | Git · CI/CD · AWS · Cloudflare · Vercel · TestFlight · Google Play Console |
 
----
+I studied artificial intelligence at **Universidad de Palermo** for two and a half years without completing the degree. I also trained in full-stack web development at **Henry**.
 
-## Proyecto destacado
-
-### [Bloomaut](ENLACE_DEL_PROYECTO)
-
-Plataforma mobile que utiliza inteligencia artificial para ayudar a personas y negocios a construir su identidad y generar contenido para redes sociales.
-
-**Rol:** Cofundador, Mobile Developer y responsable de frontend.
-
-**Responsabilidades:**
-
-- Desarrollo completo de las aplicaciones para Android e iOS.
-- Desarrollo del frontend web.
-- Diseño de producto y experiencia de usuario.
-- Definición y priorización de funcionalidades.
-- Integración con APIs REST y servicios de inteligencia artificial.
-- Coordinación del equipo técnico.
-- Publicación y distribución de aplicaciones.
-
-**Tecnologías:** Kotlin · Jetpack Compose · SwiftUI · Next.js · TypeScript · OpenAI API · Vercel
-
----
-
-## Experiencia destacada
-
-- Construcción de dos aplicaciones mobile desde cero.
-- Publicación de aplicaciones en Google Play y App Store.
-- Implementación nativa de FFmpeg en Android e iOS para edición de video.
-- Coordinación de equipos de hasta 6 personas.
-- Experiencia trabajando de manera remota con equipos de España y Colombia.
-- Participación en decisiones de arquitectura, producto y UX.
-- Integración de aplicaciones con APIs REST y servicios de inteligencia artificial.
-
----
-
-## Actualmente
-
-Construyendo y validando Bloomaut mientras busco oportunidades remotas como:
-
-`Android Developer` · `Android Engineer` · `Mobile Engineer` · `Kotlin Developer`
-
-También estoy abierto a posiciones de:
-
-`Frontend Developer` · `Full-Stack Developer con orientación frontend`
-
----
-
-> Me interesa construir productos completos, desde la experiencia de usuario hasta su publicación en producción.
+[Browse all projects](https://homero-gazze.vercel.app/proyectos/) · [Portfolio source](https://github.com/ChampiMagic/homero-gazze) · [Freelance profile](https://www.workana.com/freelancer/0d98a554156d7ade3d13b500aee79e24)
